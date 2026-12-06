@@ -396,3 +396,7 @@ myagent/
 *Claude düşünür. Gemini çalışır.*
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
